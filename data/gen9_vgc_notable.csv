@@ -1,0 +1,119 @@
+dex,name,form,type1,type2,hp,atk,def,spa,spd,spe,bst,gen,vgc_relevant
+6,Charizard,Base,Fire,Flying,78,84,78,109,85,100,534,1,TRUE
+149,Dragonite,Base,Dragon,Flying,91,134,95,100,100,80,600,1,FALSE
+248,Tyranitar,Base,Rock,Dark,100,134,110,95,100,61,600,2,TRUE
+282,Gardevoir,Base,Psychic,Fairy,68,65,65,125,115,80,518,3,FALSE
+373,Salamence,Base,Dragon,Flying,95,135,80,110,80,100,600,3,FALSE
+376,Metagross,Base,Steel,Psychic,80,135,130,95,90,70,600,3,FALSE
+380,Latias,Base,Dragon,Psychic,80,80,90,110,130,110,600,3,FALSE
+381,Latios,Base,Dragon,Psychic,80,90,80,130,110,110,600,3,FALSE
+384,Rayquaza,Base,Dragon,Flying,105,150,90,150,90,95,680,3,FALSE
+445,Garchomp,Base,Dragon,Ground,108,130,95,80,85,102,600,4,TRUE
+448,Lucario,Base,Fighting,Steel,70,110,70,115,70,90,525,4,FALSE
+461,Weavile,Base,Dark,Ice,70,120,65,45,85,125,510,4,TRUE
+462,Magnezone,Base,Electric,Steel,70,70,115,130,90,60,535,4,FALSE
+466,Electivire,Base,Electric,,75,123,67,95,85,95,540,4,FALSE
+472,Gliscor,Base,Ground,Flying,75,95,125,45,75,95,510,4,FALSE
+530,Excadrill,Base,Ground,Steel,110,135,60,50,65,88,508,5,TRUE
+534,Conkeldurr,Base,Fighting,,105,140,95,55,65,45,505,5,FALSE
+609,Chandelure,Base,Ghost,Fire,60,55,90,145,90,80,520,5,FALSE
+635,Hydreigon,Base,Dark,Dragon,92,105,90,125,90,98,600,5,FALSE
+637,Volcarona,Base,Bug,Fire,85,60,65,135,105,100,550,5,TRUE
+658,Greninja,Base,Water,Dark,72,95,67,103,71,122,530,6,FALSE
+681,Aegislash,Shield,Steel,Ghost,60,50,150,50,150,60,520,6,TRUE
+700,Sylveon,Base,Fairy,,95,65,65,110,130,60,525,6,FALSE
+706,Goodra,Base,Dragon,,90,100,70,110,150,80,600,6,FALSE
+715,Noivern,Base,Flying,Dragon,85,70,80,97,80,123,535,6,FALSE
+730,Incineroar,Base,Fire,Dark,95,115,90,80,90,60,530,7,TRUE
+740,Crabominable,Base,Fighting,Ice,97,132,77,62,67,43,478,7,FALSE
+745,Lycanroc,Midday,Rock,,75,115,65,55,65,112,487,7,FALSE
+750,Mudsdale,Base,Ground,,100,125,100,55,85,35,500,7,FALSE
+758,Salazzle,Base,Poison,Fire,68,64,60,111,60,117,480,7,FALSE
+763,Tsareena,Base,Grass,,172,120,98,65,98,72,625,7,FALSE
+768,Golisopod,Base,Bug,Water,75,125,140,60,90,40,530,7,FALSE
+776,Turtonator,Base,Fire,Dragon,60,78,135,91,85,36,485,7,FALSE
+778,Mimikyu,Base,Ghost,Fairy,55,90,80,50,105,96,476,7,FALSE
+791,Solgaleo,Base,Psychic,Steel,137,137,107,113,89,97,680,7,FALSE
+792,Lunala,Base,Psychic,Ghost,137,113,89,137,107,97,680,7,FALSE
+800,Necrozma,Dusk-Mane,Psychic,Steel,97,157,127,113,109,77,680,7,FALSE
+800,Necrozma,Dawn-Wings,Psychic,Ghost,97,113,109,157,127,77,680,7,FALSE
+823,Corviknight,Base,Flying,Steel,98,87,105,53,85,67,495,8,TRUE
+830,Eldegoss,Base,Grass,,60,50,61,50,122,60,403,8,FALSE
+834,Drednaw,Base,Water,Rock,90,115,90,48,68,74,485,8,FALSE
+839,Coalossal,Base,Rock,Fire,110,80,120,80,90,30,510,8,FALSE
+844,Sandaconda,Base,Ground,,72,107,125,65,70,71,510,8,FALSE
+849,Toxtricity,Amped,Electric,Poison,75,98,70,114,70,75,502,8,FALSE
+858,Hatterene,Base,Psychic,Fairy,57,90,95,136,103,29,510,8,TRUE
+861,Grimmsnarl,Base,Dark,Fairy,95,130,65,60,75,60,485,8,TRUE
+880,Dracozolt,Base,Electric,Dragon,90,100,90,80,70,75,505,8,FALSE
+884,Duraludon,Base,Steel,Dragon,70,95,115,120,50,85,535,8,FALSE
+887,Dragapult,Base,Dragon,Ghost,88,120,75,100,75,142,600,8,TRUE
+888,Zacian,Hero,Fairy,,92,130,115,80,115,138,670,8,FALSE
+888,Zacian,Crowned,Fairy,Steel,92,150,115,80,115,148,700,8,TRUE
+889,Zamazenta,Hero,Fighting,,92,130,115,80,115,138,670,8,FALSE
+889,Zamazenta,Crowned,Fighting,Steel,92,130,145,80,145,128,720,8,TRUE
+890,Eternatus,Base,Poison,Dragon,140,85,95,145,95,130,690,8,FALSE
+892,Urshifu,Rapid-Strike,Fighting,Water,100,130,100,63,60,97,550,8,TRUE
+892,Urshifu,Single-Strike,Fighting,Dark,100,130,100,63,60,97,550,8,TRUE
+893,Zarude,Base,Dark,Grass,105,120,105,70,95,105,600,8,FALSE
+894,Regieleki,Base,Electric,,80,100,50,100,50,200,580,8,TRUE
+895,Regidrago,Base,Dragon,,200,100,50,100,50,80,580,8,FALSE
+896,Glastrier,Base,Ice,,100,145,130,65,110,30,580,8,FALSE
+897,Spectrier,Base,Ghost,,100,65,60,145,80,130,580,8,FALSE
+898,Calyrex,Ice-Rider,Psychic,Ice,100,165,150,85,130,50,680,8,TRUE
+898,Calyrex,Shadow-Rider,Psychic,Ghost,100,85,80,165,100,150,680,8,TRUE
+905,Enamorus,Therian,Fairy,Flying,74,115,70,135,80,106,580,8,FALSE
+905,Enamorus,Incarnate,Fairy,Flying,74,115,70,135,80,106,580,8,FALSE
+900,Kleavor,Base,Bug,Rock,70,135,95,45,70,85,500,8,FALSE
+901,Ursaluna,Base,Ground,Normal,130,140,105,45,80,50,550,8,TRUE
+902,Basculegion,Male,Water,Ghost,120,112,65,80,75,78,530,8,FALSE
+903,Sneasler,Base,Fighting,Poison,80,130,60,40,80,120,510,8,FALSE
+904,Overqwil,Base,Dark,Poison,85,115,95,65,65,85,510,8,FALSE
+906,Sprigatito,Base,Grass,,40,61,54,45,45,65,310,9,FALSE
+909,Fuecoco,Base,Fire,,67,45,59,63,40,36,310,9,FALSE
+912,Quaxly,Base,Water,,55,65,45,50,45,50,310,9,FALSE
+925,Maushold,Base,Normal,,74,75,70,65,75,111,470,9,FALSE
+931,Flamigo,Base,Flying,Fighting,82,115,74,75,64,90,500,9,FALSE
+935,Klawf,Base,Rock,,70,100,115,35,55,75,450,9,FALSE
+936,Capsakid,Base,Grass,,50,62,40,62,40,50,304,9,FALSE
+939,Breloom,Base,Grass,Fighting,60,130,80,45,60,70,445,4,FALSE
+940,Veluza,Base,Water,Psychic,90,102,73,78,65,70,478,9,FALSE
+941,Dondozo,Base,Water,,150,100,115,65,65,35,530,9,TRUE
+942,Tatsugiri,Base,Dragon,Water,68,50,60,120,95,111,504,9,TRUE
+943,Annihilape,Base,Fighting,Ghost,110,115,80,50,90,90,535,9,TRUE
+944,Clodsire,Base,Poison,Ground,130,75,60,45,100,20,430,9,TRUE
+945,Farigiraf,Base,Normal,Psychic,120,90,70,90,90,60,520,9,FALSE
+946,Dudunsparce,Two-Segment,Normal,,125,100,80,85,75,55,520,9,FALSE
+947,Kingambit,Base,Dark,Steel,100,135,120,60,85,50,550,9,TRUE
+948,Great Tusk,Base,Ground,Fighting,115,131,131,53,53,87,570,9,TRUE
+949,Scream Tail,Base,Fairy,Psychic,115,65,99,65,115,111,570,9,FALSE
+950,Brute Bonnet,Base,Grass,Dark,111,127,99,79,99,55,570,9,FALSE
+951,Flutter Mane,Base,Ghost,Fairy,55,55,55,135,135,135,570,9,TRUE
+952,Slither Wing,Base,Bug,Fighting,85,135,79,85,105,81,570,9,FALSE
+953,Sandy Shocks,Base,Electric,Ground,85,81,97,121,85,101,570,9,FALSE
+954,Iron Treads,Base,Ground,Steel,90,112,120,72,70,106,570,9,TRUE
+955,Iron Bundle,Base,Ice,Water,56,80,114,124,60,136,570,9,TRUE
+956,Iron Hands,Base,Fighting,Electric,154,140,108,50,68,50,570,9,TRUE
+957,Iron Jugulis,Base,Dark,Flying,94,80,86,122,80,108,570,9,FALSE
+958,Iron Moth,Base,Fire,Poison,80,70,60,140,110,110,570,9,FALSE
+959,Iron Thorns,Base,Rock,Electric,100,134,110,70,84,72,570,9,FALSE
+960,Frigibax,Base,Dragon,Ice,65,75,45,35,45,55,320,9,FALSE
+978,Gimmighoul,Base,Ghost,,45,30,70,35,73,10,263,9,FALSE
+979,Gholdengo,Base,Steel,Ghost,87,60,95,133,91,84,550,9,TRUE
+980,Wo-Chien,Base,Dark,Grass,85,85,100,95,135,70,570,9,FALSE
+981,Chien-Pao,Base,Dark,Ice,80,120,80,90,65,135,570,9,TRUE
+982,Ting-Lu,Base,Dark,Ground,155,110,125,55,80,45,570,9,TRUE
+983,Chi-Yu,Base,Dark,Fire,55,80,80,135,120,100,570,9,TRUE
+984,Roaring Moon,Base,Dragon,Dark,105,139,71,55,101,119,590,9,TRUE
+985,Iron Valiant,Base,Fairy,Fighting,74,130,90,120,60,116,590,9,TRUE
+986,Koraidon,Base,Fighting,Dragon,100,135,115,85,100,135,670,9,TRUE
+987,Miraidon,Base,Electric,Dragon,100,85,100,135,115,135,670,9,TRUE
+996,Walking Wake,Base,Water,Dragon,99,83,91,125,83,109,590,9,TRUE
+997,Iron Leaves,Base,Grass,Psychic,90,130,88,70,108,104,590,9,FALSE
+1007,Koraidon,Apex,Fighting,Dragon,100,135,115,85,100,135,670,9,TRUE
+1008,Miraidon,Ultimate,Electric,Dragon,100,85,100,135,115,135,670,9,TRUE
+1017,Ogerpon,Teal,Grass,,80,120,84,60,96,110,550,9,TRUE
+1017,Ogerpon,Wellspring,Water,Grass,80,120,84,60,96,110,550,9,TRUE
+1017,Ogerpon,Hearthflame,Fire,Grass,80,120,84,60,96,110,550,9,TRUE
+1017,Ogerpon,Cornerstone,Rock,Grass,80,120,84,60,96,110,550,9,TRUE
+1024,Terapagos,Stellar,Normal,,95,95,110,105,110,85,600,9,TRUE
